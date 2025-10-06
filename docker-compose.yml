@@ -1,0 +1,21 @@
+# docker-compose.yml
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: sentiment-api
+    ports:
+      - "8000:8000"
+    environment:
+      # you can point to a different model dir if needed
+      - MODEL_PATH=/app/artifacts/model
+      - MAX_BATCH=64
+      - TOKENIZERS_PARALLELISM=false
+    volumes:
+      - ./artifacts:/app/artifacts:rw
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/healthz"]
+      interval: 20s
+      timeout: 3s
+      retries: 5
+      start_period: 15s

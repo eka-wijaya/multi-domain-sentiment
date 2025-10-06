@@ -1,0 +1,52 @@
+# -------------------------
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual envs & local config
+.venv/
+.env
+.python-version
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project artifacts (generated)
+artifacts/
+!artifacts/.gitkeep
+
+# If you prefer to version small data, remove these:
+# artifacts/data/
+# !artifacts/.gitkeep
+
+# -------------------------
+# Caches (big & noisy)
+.hf_home/
+.huggingface/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+runs/
+
+# Torch / HF model shards (if they end up in repo by mistake)
+*.bin
+*.safetensors
+*.pt
+
+# -------------------------
+# Editors/IDEs
+.vscode/
+.idea/
+.history/
+
+# -------------------------
+# Coverage / reports
+.coverage
+coverage.xml
+htmlcov/

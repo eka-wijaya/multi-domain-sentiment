@@ -1,0 +1,12 @@
+# .dockerignore
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+
+# Large/ephemeral stuff
+artifacts/logs/
+artifacts/tmp_checkpoints/
+runs/
+*.ipynb_checkpoints
